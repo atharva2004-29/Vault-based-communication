@@ -1,0 +1,24 @@
+{
+  "name": "hybrid-vault-node",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start:vault": "node vault/server.js",
+    "start:server": "node server/server.js",
+    "start:client": "node client/client.js",
+    "test": "mocha tests/**/*.test.js --timeout 20000"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "libsodium-wrappers-sumo": "^0.7.13",
+    "node-forge": "^1.3.1"
+  },
+  "devDependencies": {
+    "chai": "^4.4.1",
+    "mocha": "^10.7.0"
+  }
+}
